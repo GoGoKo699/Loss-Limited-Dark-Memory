@@ -272,17 +272,17 @@ Here $`c_\eta=-\log_2(1-z_\eta)`$. The upper bound follows because every dark-in
 
 **Source pointers.** [Wilde v8][wilde], §24.7.2; [Capacity](../science/capacity.md), Proposition 4, Corollary 5, and (C14)–(C19).
 
-### M21. Fixed noise and the nonuniform noiseless limit
+### M21. Fixed noise and the vanishing-loss crossover
 
-**Central question.** How can the noisy penalty be linear in rank while noiseless dark-space redundancy contains an extra logarithm?
+**Central question.** How does the extra cost of darkness change when local loss tends to zero as the number of emitters per profile grows?
 
-**Understanding target.** At $`\eta=1`$ the capacity is $`\log_2\dim\mathcal K_G`$ and the inherited worst-profile deficit is $`\Theta(r\log(B/r))`$ for $`1\le r=o(B)`$. At each fixed $`1/2\lt \eta\lt 1`$, the benchmark and its optimal population differ, giving the linear noisy law. As $`\eta\to1`$, $`p_\eta\to1/2`$ and $`c_\eta`$ diverges, so the bound is not uniform in that limit. Ordinary local loss still imposes the finite positive-capacity horizon $`\kappa t\lt \ln2`$.
+**Understanding target.** At each fixed $`1/2\lt\eta\lt1`$, the worst-profile penalty is $`\Theta_\eta(r)`$. As $`\eta\uparrow1`$ and $`B/r\to\infty`$ together, the sharp leading penalty is $`r\log_2\min\{\sqrt{B/r},(1-2p_\eta)^{-1}\}`$. The uniform-group calculation gives this leading term, and overlapping profiles can produce a larger finite penalty. At $`\eta=1`$ the capacity is $`\log_2\dim\mathcal K_G`$.
 
-**Dependencies and story role.** M10 and M19–M20 provide the biased optimizer and the noisy rank law. This milestone reconciles the global conclusion with the noiseless dimension theorem and finite-cell continuity.
+**Dependencies and story role.** M10 and M19–M20 provide the biased optimizer and the fixed-loss rank law. At small loss, permutation averaging and excitation thinning in a uniform group give a lower bound on the worst penalty. Tilting the trial excitation population away from half gives the uniform upper bound.
 
-**Conceptual connection.** Attenuating the normalized dark projector already recovers the qualitative local-loss benchmark when $`r=o(B)`$. The weighted argument improves the finite deficit to $`O_\eta(r)`$; it does not first make that qualitative limit possible or imply that noise increases absolute capacity.
+**Conceptual connection.** The capacity optimum approaches half excitation with $`1-2p_\eta\sim(1-\eta)\ln[1/(1-\eta)]/2`$. Compare this with the excitation fluctuation scale $`(B/r)^{-1/2}`$ to decide which logarithm sets the leading penalty.
 
-**Source pointers.** [Wilde v8][wilde], §24.7.2; [Weighted kernel](../science/weighted-kernel.md), §4; [Capacity](../science/capacity.md), the unweighted comparison in §4 and the limit discussion in §6.
+**Source pointers.** [Wilde v8][wilde], §24.7.2. [Capacity](../science/capacity.md), §6. [Vanishing-loss crossover](../science/vanishing-loss.md), §§1–4.
 
 ### M22. Which calibration errors change the protected channel?
 

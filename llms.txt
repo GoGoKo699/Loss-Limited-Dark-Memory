@@ -1,6 +1,6 @@
 # Loss-Limited Dark Memory
 
-This repository studies passive storage in the common kernel of arbitrary collective lowering profiles while homogeneous independent amplitude damping remains. The main result is a finite O(r) loss of dark-input cell capacity relative to B ordinary amplitude-damping channels, with a matching worst-profile lower bound at fixed survival 1/2<eta<1.
+This repository studies passive storage in the common kernel of arbitrary collective lowering profiles with homogeneous independent amplitude damping. In a B-emitter cell, the worst-profile dark-input capacity penalty is of order r at fixed positive loss. In the joint limit of vanishing loss epsilon and growing B/r, its leading term is r times the smaller of (1/2) log2(B/r) and log2[1/(epsilon ln(1/epsilon))].
 
 ## Authoritative routes
 
@@ -8,6 +8,7 @@ This repository studies passive storage in the common kernel of arbitrary collec
 - Physical generators, passive interval, input restriction and operational limit: science/model.md.
 - Excitation-graded injection and weighted partition bound: science/weighted-kernel.md.
 - Relative-entropy identity, optimized coherent information and matched noisy rank law: science/capacity.md.
+- Exact uniform-group capacity, joint low-loss limit and comparisons with overlapping profiles: science/vanishing-loss.md.
 - One common encoder and decoder under fixed-cell uncertainty: science/robustness.md.
 - Efficient erasure endpoints, calibration acquisition and charged resources: science/implementation.md.
 - Two-emitter delayed-basis retrieval, classical comparator and finite error budget: science/operational-advantage.md.

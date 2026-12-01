@@ -18,9 +18,12 @@ BQ_{\mathrm{AD}}(\eta)-c_\eta r
 
 Here $`Q_{\mathrm{AD}}`$ is the ordinary qubit amplitude-damping capacity, and $`c_\eta`$ is an explicit constant depending only on local survival. Disjoint pair profiles incur exactly $`rQ_{\mathrm{AD}}`$ capacity loss. The worst penalty is therefore **of order $`r`$ at fixed finite local loss**, uniformly over the supplied profiles. This improves the finite overhead obtained from the ideal dark-space dimension bound.
 
+When local loss $`\epsilon=1-\eta`$ vanishes and $`B/r`$ grows, the [sharp crossover](science/vanishing-loss.md) gives a worst-case deficit asymptotic to $`r\log_2\min\{\sqrt{B/r},1/(1-2p_\eta)\}`$, where $`p_\eta`$ is the independent-channel capacity optimizer. The exact uniform-group capacity yields the matching leading term. [Multimode Dark Memory](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/main/science/overlapping-profiles.md) supplies an overlapping example with a strictly larger penalty than every disjoint uniform arrangement at the same width, rank and sufficiently small positive local loss.
+
 | Result | Operational content | Scope |
 |---|---|---|
 | [Weighted kernel and capacity law](science/capacity.md) | At most $`c_\eta r`$ qubits of cell capacity lost relative to ordinary local damping | Dark-input architecture; homogeneous independent local loss; information-theoretic endpoint coding |
+| [Exact group capacity and sharp crossover](science/vanishing-loss.md) | Exact one-group capacity and the leading worst-profile deficit as loss vanishes | Homogeneous local loss, arbitrary profile rank and growing $`B/r`$ |
 | [Robust common code](science/robustness.md) | One encoder and decoder work for a certified neighborhood of the nominal cell channel | One unknown fixed channel repeated independently across cells |
 | [Efficient erasure construction](science/implementation.md) | A single-excitation dark code turns local loss into a flagged erasure | Known profile span; final-only erasure correction; polynomial endpoint algorithms |
 | [Two-emitter retrieval advantage](science/operational-advantage.md) | Explicit finite margin over every classical measurement-and-record strategy | Static coupling error, independent cells, and charged storage and endpoint errors |
@@ -50,7 +53,7 @@ At a 10% tolerated error fraction, 2,200 independent pairs have quantum acceptan
 
 ## Read the science
 
-Start with the [scientific map](science/README.md), then follow the [physical model](science/model.md), [weighted common kernel](science/weighted-kernel.md), [capacity theorem](science/capacity.md), [uncertainty bound](science/robustness.md), [implementation costs](science/implementation.md), and [operational advantage](science/operational-advantage.md). The [prior-work comparison](science/prior-work.md) identifies inherited ingredients and the specific new conclusion. The [reference index](references/README.md) organizes the source material.
+Start with the [scientific map](science/README.md), then follow the [physical model](science/model.md), [weighted common kernel](science/weighted-kernel.md), [capacity theorem](science/capacity.md), [vanishing-loss crossover](science/vanishing-loss.md), [uncertainty bound](science/robustness.md), [implementation costs](science/implementation.md), and [operational advantage](science/operational-advantage.md). The [prior-work comparison](science/prior-work.md) identifies inherited ingredients and the specific new conclusion. The [reference index](references/README.md) organizes the source material.
 
 The [LLM reading guide](llms.txt) maps questions to authoritative pages.
 
@@ -71,7 +74,7 @@ The [verification guide](verification/README.md) explains the independent matrix
 
 ## Scope and interpretation
 
-The principal capacity theorem concerns the **dark-input restriction**, not every possible encoding into the unrestricted collective-plus-local physical channel. Fixed local loss changes the relevant benchmark: the result does not say that noise improves absolute capacity. Its constants are not uniform as local loss vanishes.
+The principal capacity theorem concerns the **dark-input restriction**, not every possible encoding into the unrestricted collective-plus-local physical channel. Fixed local loss changes the relevant benchmark: the result does not say that noise improves absolute capacity. The [joint-limit result](science/vanishing-loss.md) resolves the growing-width regime where the fixed-loss constant diverges.
 
 Exact darkness requires a supplied profile span and homogeneous local damping. Unknown mixing inside that span is harmless; components outside it, generic frequency disorder, nonuniform local rates, heating, and endpoint imperfections require separate error budgets. The fixed-cell compound theorem does not cover arbitrary adversarial changes between cells or correlated reservoirs. The simple pair guarantee assumes a static coupling direction during each hold interval.
 

@@ -1,6 +1,6 @@
 # The capacity cost of collective radiation
 
-[Storage model](model.md) · [Weighted kernel bound](weighted-kernel.md) · [Robustness](robustness.md) · [Implementation](implementation.md) · [Prior work](prior-work.md)
+[Storage model](model.md) · [Weighted kernel bound](weighted-kernel.md) · [Vanishing-loss crossover](vanishing-loss.md) · [Robustness](robustness.md) · [Implementation](implementation.md) · [Prior work](prior-work.md)
 
 At every fixed nonzero independent-loss level with positive quantum capacity, imposing arbitrary rank-$`r`$ collective dark constraints costs at most a constant times $`r`$ quantum-information bits per cell. A matching family loses one ordinary amplitude-damping channel per collective profile. The resulting worst-profile deficit is linear in $`r`$, whereas the corresponding noiseless dark-space deficit has order $`r\log(B/r)`$.
 
@@ -377,6 +377,8 @@ This is the same deficit definition as (C14), since $`Q_{\mathrm{AD}}(1)=1`$. Th
 There is no contradiction with finite-dimensional continuity. As $`\eta\to1`$, the unique maximizing populations tend to $`1/2`$: the continuous objectives $`f_\eta`$ approach $`h_2`$, whose maximizer is unique. Consequently $`z_\eta\to1`$ and $`c_\eta\to\infty`$. The linear-rank bound is not uniform in the zero-loss limit. For a fixed profile and finite cell, its capacity can approach the noiseless value continuously while the large-cell asymptotic form changes.
 
 The worst profiles in the two regimes need not be identical. Nor does a smaller relative penalty mean that adding noise increases absolute capacity. It means that, when local loss is already unavoidable, the capacity-relevant low-excitation input pays a different cost for the collective constraints than a maximally mixed noiseless input does.
+
+The [joint-limit theorem](vanishing-loss.md) determines the sharp coefficient when local loss tends to zero and $`B/r`$ tends to infinity together. It starts from the exact uniform-group capacity, then gives the asymptotic worst-case deficit $`r\log_2\min\{\sqrt{B/r},(1-2p_\eta)^{-1}\}`$ up to relative $`o(1)`$. Overlapping profiles can incur a strictly larger deficit than all disjoint uniform groups at the same parameters.
 
 ## 7. From a capacity law to a usable memory
 
