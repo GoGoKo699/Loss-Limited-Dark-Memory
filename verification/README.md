@@ -9,6 +9,7 @@ The inspected environment used Python 3.12.14, NumPy 2.3.5 and SciPy 1.17.0. Fro
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/run_all.py
+python verification/verify_dark_capacity.py
 ```
 
 The command recomputes the diagnostics, enforces their mathematical inequalities, and compares the resulting record with [results.json](results.json). Numerical comparison allows small floating-point differences. It does not modify the reference output. Use `--write` only to intentionally regenerate that output after reviewing a scientific change.
@@ -25,6 +26,8 @@ The command recomputes the diagnostics, enforces their mathematical inequalities
 | Single-excitation erasure channel | Exponentiate simultaneous collective/local generators, including a collective Lamb term, on every encoded matrix unit | Four cells, 3 or 4 emitters, two local-loss values |
 | Complex calibration disks | Random complex perturbations and the analytic extremizer | 30,000 samples and three exact extremal parameter choices |
 | Operational and capacity examples | Evaluate the stated formulas | The two-emitter error margin and the 32-emitter compound-rate lower bound |
+| [Uniform-group capacity](../science/vanishing-loss.md) | Compare receiver and complementary states from dense Kraus evolution with the predicted binomial thinning of normalized dark-sector projectors | 75 input and survival settings, 2–6 emitters |
+| Overlapping profiles | Compare four-emitter capacity formulas with dense coherent information. Compare modular rank bounds with the proved three-group dimension and check the nine-emitter positive-loss separation | Six survival values and three integer-profile sizes |
 
 In the inspected run, the largest dark-invariance residual was below $`8.4\times10^{-15}`$, the largest pair-formula discrepancy below $`1.7\times10^{-14}`$, and the largest erasure-channel discrepancy below $`8.5\times10^{-16}`$. The committed output records the actual values. Such residuals are diagnostic evidence for the implementations, not error bars on an experimental device or a proof for arbitrary system size.
 
@@ -32,7 +35,7 @@ In the inspected run, the largest dark-invariance residual was below $`8.4\times
 
 The script does not implement an asymptotically optimal common-kernel encoder, reconstruct an actual bath, certify a device's calibration, simulate arbitrarily many cells, or validate the imported coding theorems. Those assumptions and proof dependencies are stated in [the model](../science/model.md), [capacity](../science/capacity.md), [robustness](../science/robustness.md) and [implementation](../science/implementation.md) pages.
 
-`weighted_capacity.py` and `pair_lindblad.py` contain the small-matrix primitives used by the suite. `run_all.py` is the authoritative reproduction command.
+`weighted_capacity.py` and `pair_lindblad.py` contain the small-matrix primitives used by `run_all.py`. The companion `verify_dark_capacity.py` checks the uniform-group formula and the overlap examples. Its modular ranks give lower bounds on the corresponding real ranks. The matching analytic total certifies the reported nullity in each sector.
 
 ## Hosted mathematical presentation
 

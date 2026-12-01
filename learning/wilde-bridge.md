@@ -239,6 +239,12 @@ The finite penalty is the important refinement. The earlier dimension bound, com
 
 At zero local loss, the worst dark-dimension penalty instead has order $`r\log(B/r)`$ for $`1\le r=o(B)`$. The constant $`c_\eta`$ diverges as $`\eta`$ approaches one, so these statements have different limits. A smaller penalty relative to a noisy benchmark does not mean that noise increases absolute capacity.
 
+### 6.1. Follow the optimum toward half excitation
+
+The [exact uniform-group calculation](../science/vanishing-loss.md) uses Wilde's single-letter degradable-channel capacity and relative-entropy data processing. Permutation averaging reduces the input to a distribution of dark excitation sectors. The two outputs thin that distribution at different rates. The comparison with independent amplitude damping pays the logarithm of the missing sector fraction.
+
+Near zero loss, the optimal excitation population approaches half. Its distance from half competes with the natural $`n^{-1/2}`$ fluctuation across a group of $`n`$ emitters. In the arbitrary-profile upper bound, a small tilt in the trial input population keeps the weighted kernel estimate useful near half excitation. The same stationary relative-entropy identity then compares the tilted input with the true optimum. [Multimode Dark Memory](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/main/science/overlapping-profiles.md) computes a common-kernel dimension that quantifies an additional cost of overlap at sufficiently small loss.
+
 ## 7. Four guarantees with different interfaces
 
 | Result | Operational meaning | Required scope |

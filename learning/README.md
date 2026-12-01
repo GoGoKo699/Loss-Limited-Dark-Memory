@@ -15,7 +15,7 @@ The [milestone map](milestones.md) contains exactly thirty project-defined targe
 | Phase | Milestones | Direction of the story |
 |---|---|---|
 | Background and preliminaries | M01–M12 | From one noisy qubit and a protected state to coherent information, capacity and a fair storage task |
-| Narrative and innovation | M13–M30 | From dark-space invariance and the weighted count to the sharp rank penalty, quantified uncertainty, explicit constructions and the complete operational comparison |
+| Narrative and innovation | M13–M30 | From dark-space invariance and the weighted count to the sharp rank penalty and its vanishing-loss crossover, quantified uncertainty, explicit constructions and the complete operational comparison |
 
 Each milestone states its central question, understanding target, dependencies, conceptual connection and source pointers. The map describes the scientific connections needed to understand the result; technical details remain in their authoritative proof pages.
 
@@ -25,6 +25,7 @@ Each milestone states its central question, understanding target, dependencies, 
 |---|---|
 | What does the memory actually do? | [Bridge and worked cell](wilde-bridge.md), then [physical model](../science/model.md) and [two-emitter retrieval](../science/operational-advantage.md) |
 | Why is the finite penalty proportional to collective rank? | [Weighted kernel](../science/weighted-kernel.md), then [capacity theorem](../science/capacity.md) |
+| What changes when local loss tends to zero? | [Exact group capacity and crossover](../science/vanishing-loss.md), then the [overlap dimension comparison](https://github.com/GoGoKo699/Multimode-Dark-Memory/blob/main/science/overlapping-profiles.md) |
 | Which imperfections are tolerated? | [Robustness and paid calibration](../science/robustness.md), then [implementation assumptions](../science/implementation.md) |
 | Which rates have explicit efficient endpoints? | [Single-excitation erasure construction](../science/implementation.md), compared with the [general capacity guarantee](../science/capacity.md) |
 | How can the finite formulas be checked? | [Verification guide](../verification/README.md) and its committed numerical record |
