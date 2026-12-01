@@ -44,7 +44,7 @@ To see this, use $`p_*\to1/2`$ in the stationarity condition $`\eta\ln[(1-\eta p
 Define the dark weight at the Bernoulli population $`p`$ by
 
 ```math
-A_n(p)=\operatorname{Tr}(P_{\mathrm{dark}}\tau_p^{\otimes n})
+A_n(p)=\mathrm{Tr}(P_{\mathrm{dark}}\tau_p^{\otimes n})
 =\mathbb E[a_n(K)],\qquad K\sim\mathrm{Bin}(n,p),
 ```
 
